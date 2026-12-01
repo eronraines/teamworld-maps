@@ -1,0 +1,32 @@
+Rainbow Lake map: sources and licences
+
+Ground and tree heights: USGS 3DEP LiDAR, Shelby County TN 2017 (public domain).
+Aerial photo: USDA NAIP, 10 June 2025, 30 cm (public domain).
+Paths, buildings, water outlines: OpenStreetMap contributors (ODbL 1.0), https://www.openstreetmap.org/copyright
+Soils (used in species estimates): USDA NRCS SSURGO. Plant records: GBIF / iNaturalist (CC BY and CC BY-NC).
+Tree species study: Heineke (2009), Floristic study of the Overton Park forest. Crown widths: Bechtold (2003).
+Live weather: National Weather Service (api.weather.gov, KMEM); Open-Meteo (CC BY 4.0). Satellite: GOES-East via NASA GIBS. Soundings: Iowa Environmental Mesonet.
+Sky: @takram/three-atmosphere and @takram/three-clouds (MIT; Bruneton precomputed scattering code BSD-3, INRIA). three.js (MIT). postprocessing (zlib).
+Sky Log cloud tool: the cloud tool runs on the ESCI 1010 Sky Log service; the game sends it the photo taken in the game and shows its answer. Cloud names and plain descriptions written for this map from the WMO International Cloud Atlas.
+Skylog Birds maths: the live Skylog Birds app (soarmath.js, measure.js, sounding.js).
+Avatar, radio, birds and calls: the ESCI 1010 Memphis world game (credits in game/data/birds.js).
+
+tex/litter_*.jpg: Poly Haven "forest_leaves_02", CC0, https://polyhaven.com/a/forest_leaves_02
+tex/asphalt_*.jpg: Poly Haven "asphalt_02", CC0, https://polyhaven.com/a/asphalt_02
+tex/concrete_*.jpg: Poly Haven "concrete_floor_02", CC0, https://polyhaven.com/a/concrete_floor_02
+tex/dirt_*.jpg: Poly Haven "brown_mud_leaves_01", CC0, https://polyhaven.com/a/brown_mud_leaves_01
+tex/brick_*.jpg: Poly Haven "red_brick_03", CC0, https://polyhaven.com/a/red_brick_03
+tex/plaster_*.jpg: Poly Haven "painted_plaster_wall", CC0, https://polyhaven.com/a/painted_plaster_wall
+tex/concretewall_*.jpg: Poly Haven "cracked_concrete_wall", CC0, https://polyhaven.com/a/cracked_concrete_wall
+tex/stone_*.jpg: Poly Haven "medieval_blocks_03", CC0, https://polyhaven.com/a/medieval_blocks_03
+tex/roof_*.jpg: Poly Haven "roof_09", CC0, https://polyhaven.com/a/roof_09
+tex/metal_*.jpg: Poly Haven "corrugated_iron", CC0, https://polyhaven.com/a/corrugated_iron
+tex/furrow_*.jpg: Poly Haven "bark_brown_02", CC0, https://polyhaven.com/a/bark_brown_02
+tex/narrow_*.jpg: Poly Haven "bark_brown_01", CC0, https://polyhaven.com/a/bark_brown_01
+tex/ridged_*.jpg: Poly Haven "tree_bark_03", CC0, https://polyhaven.com/a/tree_bark_03
+tex/dark_*.jpg: Poly Haven "bark_willow", CC0, https://polyhaven.com/a/bark_willow
+tex/plates_*.jpg: Poly Haven "pine_bark", CC0, https://polyhaven.com/a/pine_bark
+tex/dark2_*.jpg: Poly Haven "bark_willow_02", CC0, https://polyhaven.com/a/bark_willow_02
+tex/beech_col.jpg: Wikimedia Commons, File:American Beech (Fagus grandifolia) bark detail.jpg (MONGO), Public domain (author release)
+tex/ground_*.jpg, tex/b_*.jpg, models/plants/*: Poly Haven (CC0): forest_leaves_02, forest_leaves_04, forest_ground_04, forrest_ground_01, brown_mud_leaves_01, asphalt_02, concrete_floor_worn_001, rocks_ground_02, red_brick_03, white_plaster_02, beige_wall_001, roof_09, pavement_02; fern_02, grass_medium_01/02, shrub_sorrel_01, weed_plant_02, celandine_01, dry_branches_medium_01, nettle_plant, moss_01.
+Lawn texture: from the Memphis world game textures.
