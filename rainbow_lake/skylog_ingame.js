@@ -175,8 +175,8 @@
       const L = load(); L.push(rec); store(L)
       const right = skyType.includes(o.type)
       body.innerHTML = `<div class="sl"><h3>Saved (in-game)</h3><p>${o.decision === 'Agree' ? `You and the tool said <b>${esc(o.type)}</b>.` : `You said <b>${esc(o.type)}</b>${o.guess1 ? '; the tool guessed ' + esc(o.guess1) : ''}.`}</p>
-        <p>${right ? `<span class="right">Matches the sky.</span> The sky here is drawn as ${esc(drawn.join(', ') || 'clear')}.` : `The sky here is drawn as <b>${esc(drawn.join(', ') || 'clear')}</b> (${esc(skyType.join(', '))}). Look for: ${esc(skyType.map(t => HELP[t]).join(' '))}`}</p>
-        ${info && info.placement ? `<p class="small">Cloud field: ${esc(info.placement)}.</p>` : ''}<button class="pri" data-a="home">Done</button></div>`
+        <p>${right ? `<span class="right">That matches the sky over Rainbow Lake right now: ${esc(skyType.join(' and ').toLowerCase())}.</span>` : `The sky over Rainbow Lake right now: <b>${esc(skyType.join(' and ').toLowerCase())}</b>. Look for: ${esc(skyType.map(t => HELP[t]).join(' '))}`}</p>
+        <button class="pri" data-a="home">Done</button></div>`
       body.querySelector('[data-a=home]').onclick = home
       if (W.onSkylogSaved) W.onSkylogSaved(rec, right) }
     home()
