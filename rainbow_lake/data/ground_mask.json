@@ -1,0 +1,20 @@
+{
+ "file": "data/ground_mask.png",
+ "cell_m": 0.5,
+ "size": 2080,
+ "half_m": 520.0,
+ "frame": "x metres east, z metres south of the lake centre; pixel (row i, col j) covers x = j*0.5 - half .. +0.5, z = i*0.5 - half .. +0.5",
+ "codes": {
+  "0": "open ground, walkable (lawn, meadow, leaf litter, bare soil)",
+  "1": "path or paved, walkable (asphalt, concrete, gravel, trails at measured width)",
+  "2": "water",
+  "3": "building"
+ },
+ "read_in_js": "img -> canvas -> getImageData; code = data[(i*size+j)*4]",
+ "share": {
+  "0": 0.7843,
+  "1": 0.1598,
+  "2": 0.009,
+  "3": 0.0469
+ }
+}
