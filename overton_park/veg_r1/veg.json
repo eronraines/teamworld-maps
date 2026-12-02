@@ -1,0 +1,456 @@
+{
+ "models": [
+  "american_beech",
+  "american_hornbeam",
+  "bald_cypress",
+  "bitternut_hickory",
+  "black_cherry",
+  "black_oak",
+  "boxelder",
+  "callery_pear",
+  "cherry_laurel",
+  "cherrybark_oak",
+  "crape_myrtle",
+  "dogwood",
+  "elm",
+  "hackberry",
+  "holly",
+  "hop_hornbeam",
+  "loblolly_pine",
+  "magnolia",
+  "mockernut_hickory",
+  "pawpaw",
+  "pecan",
+  "privet",
+  "red_buckeye",
+  "red_maple",
+  "redbud",
+  "redcedar",
+  "sassafras",
+  "shumard_oak",
+  "silver_maple",
+  "slippery_elm",
+  "southern_red_oak",
+  "spicebush",
+  "sugar_maple",
+  "sweetgum",
+  "sycamore",
+  "tulip_poplar",
+  "water_oak",
+  "white_ash",
+  "white_oak",
+  "willow_oak"
+ ],
+ "dims": {
+  "american_beech": {
+   "full_triangles": 11090,
+   "height_m": 26.400979423522948,
+   "crown_radius_m": 9.62146505355835,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 2656
+  },
+  "american_hornbeam": {
+   "full_triangles": 1798,
+   "height_m": 8.015047788619995,
+   "crown_radius_m": 2.4894960594177244,
+   "trunk_radius_m": 0.09,
+   "far_triangles": 4,
+   "light_triangles": 1012
+  },
+  "bald_cypress": {
+   "full_triangles": 21420,
+   "height_m": 31.2494313621521,
+   "crown_radius_m": 6.633656558990479,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 4570
+  },
+  "bitternut_hickory": {
+   "full_triangles": 8488,
+   "height_m": 31.044982109069824,
+   "crown_radius_m": 7.729961242238798,
+   "trunk_radius_m": 0.38,
+   "far_triangles": 4,
+   "light_triangles": 2164
+  },
+  "black_cherry": {
+   "full_triangles": 10488,
+   "height_m": 24.812602005004884,
+   "crown_radius_m": 6.587493885263028,
+   "trunk_radius_m": 0.34,
+   "far_triangles": 4,
+   "light_triangles": 2640
+  },
+  "black_oak": {
+   "full_triangles": 9690,
+   "height_m": 26.537372035980226,
+   "crown_radius_m": 8.410135520765715,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 2324
+  },
+  "boxelder": {
+   "full_triangles": 9828,
+   "height_m": 13.992339744567872,
+   "crown_radius_m": 5.914636888504028,
+   "trunk_radius_m": 0.25,
+   "far_triangles": 4,
+   "light_triangles": 2640
+  },
+  "callery_pear": {
+   "full_triangles": 10768,
+   "height_m": 14.68631597518921,
+   "crown_radius_m": 2.775457163558312,
+   "trunk_radius_m": 0.24,
+   "far_triangles": 4,
+   "light_triangles": 3254
+  },
+  "cherry_laurel": {
+   "full_triangles": 6568,
+   "height_m": 10.382501134872436,
+   "crown_radius_m": 4.054591341018677,
+   "trunk_radius_m": 0.16,
+   "far_triangles": 4,
+   "light_triangles": 3002
+  },
+  "cherrybark_oak": {
+   "full_triangles": 7752,
+   "height_m": 32.1359188079834,
+   "crown_radius_m": 10.444778366088867,
+   "trunk_radius_m": 0.62,
+   "far_triangles": 4,
+   "light_triangles": 2042
+  },
+  "crape_myrtle": {
+   "full_triangles": 6780,
+   "height_m": 8.409941205978393,
+   "crown_radius_m": 3.3992572259902953,
+   "trunk_radius_m": 0.12,
+   "far_triangles": 4,
+   "light_triangles": 2046
+  },
+  "dogwood": {
+   "full_triangles": 5510,
+   "height_m": 7.691241273880005,
+   "crown_radius_m": 4.548686767591182,
+   "trunk_radius_m": 0.14,
+   "far_triangles": 4,
+   "light_triangles": 1654
+  },
+  "elm": {
+   "full_triangles": 10288,
+   "height_m": 25.74181749343872,
+   "crown_radius_m": 10.342872670770753,
+   "trunk_radius_m": 0.45,
+   "far_triangles": 4,
+   "light_triangles": 2258
+  },
+  "hackberry": {
+   "full_triangles": 9076,
+   "height_m": 23.165601634979247,
+   "crown_radius_m": 9.616404843277168,
+   "trunk_radius_m": 0.42,
+   "far_triangles": 4,
+   "light_triangles": 2234
+  },
+  "holly": {
+   "full_triangles": 7254,
+   "height_m": 8.672421998977661,
+   "crown_radius_m": 2.3585593414306643,
+   "trunk_radius_m": 0.12,
+   "far_triangles": 4,
+   "light_triangles": 3330
+  },
+  "hop_hornbeam": {
+   "full_triangles": 5372,
+   "height_m": 11.726805686950684,
+   "crown_radius_m": 4.657868127822876,
+   "trunk_radius_m": 0.12,
+   "far_triangles": 4,
+   "light_triangles": 1556
+  },
+  "loblolly_pine": {
+   "full_triangles": 5204,
+   "height_m": 33.36682163238525,
+   "crown_radius_m": 5.513258285522461,
+   "trunk_radius_m": 0.42,
+   "far_triangles": 4,
+   "light_triangles": 2436
+  },
+  "magnolia": {
+   "full_triangles": 9418,
+   "height_m": 17.795301208496095,
+   "crown_radius_m": 6.118269968032837,
+   "trunk_radius_m": 0.35,
+   "far_triangles": 4,
+   "light_triangles": 4256
+  },
+  "mockernut_hickory": {
+   "full_triangles": 6574,
+   "height_m": 27.859057502746584,
+   "crown_radius_m": 7.563205192716882,
+   "trunk_radius_m": 0.42,
+   "far_triangles": 4,
+   "light_triangles": 1686
+  },
+  "pawpaw": {
+   "full_triangles": 776,
+   "height_m": 5.756384797096253,
+   "crown_radius_m": 1.1938579520176091,
+   "trunk_radius_m": 0.05,
+   "far_triangles": 4,
+   "light_triangles": 402
+  },
+  "pecan": {
+   "full_triangles": 9340,
+   "height_m": 31.94887285232544,
+   "crown_radius_m": 10.043800048828125,
+   "trunk_radius_m": 0.55,
+   "far_triangles": 4,
+   "light_triangles": 2272
+  },
+  "privet": {
+   "full_triangles": 4116,
+   "height_m": 6.771170511245727,
+   "crown_radius_m": 3.415330424308777,
+   "trunk_radius_m": 0.07,
+   "far_triangles": 4,
+   "light_triangles": 1940
+  },
+  "red_buckeye": {
+   "full_triangles": 4544,
+   "height_m": 7.819226016998291,
+   "crown_radius_m": 3.412170453071594,
+   "trunk_radius_m": 0.06,
+   "far_triangles": 4,
+   "light_triangles": 1366
+  },
+  "red_maple": {
+   "full_triangles": 9760,
+   "height_m": 23.09074472427368,
+   "crown_radius_m": 5.387974634398047,
+   "trunk_radius_m": 0.32,
+   "far_triangles": 4,
+   "light_triangles": 2330
+  },
+  "redbud": {
+   "full_triangles": 3654,
+   "height_m": 8.309686346054077,
+   "crown_radius_m": 3.859167632398689,
+   "trunk_radius_m": 0.15,
+   "far_triangles": 4,
+   "light_triangles": 1160
+  },
+  "redcedar": {
+   "full_triangles": 9634,
+   "height_m": 11.727746744155883,
+   "crown_radius_m": 2.5081397438049318,
+   "trunk_radius_m": 0.18,
+   "far_triangles": 4,
+   "light_triangles": 4366
+  },
+  "sassafras": {
+   "full_triangles": 14132,
+   "height_m": 16.727999782562257,
+   "crown_radius_m": 6.361456680628997,
+   "trunk_radius_m": 0.22,
+   "far_triangles": 4,
+   "light_triangles": 3386
+  },
+  "shumard_oak": {
+   "full_triangles": 12378,
+   "height_m": 31.525058059692384,
+   "crown_radius_m": 10.189577980041504,
+   "trunk_radius_m": 0.58,
+   "far_triangles": 4,
+   "light_triangles": 2998
+  },
+  "silver_maple": {
+   "full_triangles": 11292,
+   "height_m": 24.11536819458008,
+   "crown_radius_m": 13.683395586488947,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 2756
+  },
+  "slippery_elm": {
+   "full_triangles": 10266,
+   "height_m": 22.12042901992798,
+   "crown_radius_m": 7.594153770688695,
+   "trunk_radius_m": 0.36,
+   "far_triangles": 4,
+   "light_triangles": 2266
+  },
+  "southern_red_oak": {
+   "full_triangles": 9928,
+   "height_m": 30.274856338500978,
+   "crown_radius_m": 9.14259909097997,
+   "trunk_radius_m": 0.55,
+   "far_triangles": 4,
+   "light_triangles": 2404
+  },
+  "spicebush": {
+   "full_triangles": 3092,
+   "height_m": 5.002018604278565,
+   "crown_radius_m": 2.9625260496139525,
+   "trunk_radius_m": 0.035,
+   "far_triangles": 4,
+   "light_triangles": 2026
+  },
+  "sugar_maple": {
+   "full_triangles": 8414,
+   "height_m": 25.279759368896485,
+   "crown_radius_m": 8.006811592011942,
+   "trunk_radius_m": 0.42,
+   "far_triangles": 4,
+   "light_triangles": 2048
+  },
+  "sweetgum": {
+   "full_triangles": 10606,
+   "height_m": 33.4172900390625,
+   "crown_radius_m": 8.735454829209903,
+   "trunk_radius_m": 0.42,
+   "far_triangles": 4,
+   "light_triangles": 2660
+  },
+  "sycamore": {
+   "full_triangles": 13296,
+   "height_m": 29.43626359939575,
+   "crown_radius_m": 11.301963221614775,
+   "trunk_radius_m": 0.6,
+   "far_triangles": 4,
+   "light_triangles": 3150
+  },
+  "tulip_poplar": {
+   "full_triangles": 11072,
+   "height_m": 39.490012130737306,
+   "crown_radius_m": 6.510913591797184,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 2780
+  },
+  "water_oak": {
+   "full_triangles": 12438,
+   "height_m": 27.637603721618653,
+   "crown_radius_m": 9.21404811859131,
+   "trunk_radius_m": 0.45,
+   "far_triangles": 4,
+   "light_triangles": 2644
+  },
+  "white_ash": {
+   "full_triangles": 9846,
+   "height_m": 30.06341802597046,
+   "crown_radius_m": 5.884788730881239,
+   "trunk_radius_m": 0.45,
+   "far_triangles": 4,
+   "light_triangles": 2478
+  },
+  "white_oak": {
+   "full_triangles": 12354,
+   "height_m": 25.561460075378417,
+   "crown_radius_m": 10.620609926837492,
+   "trunk_radius_m": 0.55,
+   "far_triangles": 4,
+   "light_triangles": 2880
+  },
+  "willow_oak": {
+   "full_triangles": 16932,
+   "height_m": 30.05852684020996,
+   "crown_radius_m": 10.425436248779297,
+   "trunk_radius_m": 0.5,
+   "far_triangles": 4,
+   "light_triangles": 3564
+  }
+ },
+ "n": 27370,
+ "cols": [
+  "x",
+  "z",
+  "h",
+  "cr",
+  "dbh",
+  "ivy",
+  "model",
+  "yaw",
+  "sim"
+ ],
+ "skipped": {
+  "possible_loss": 1606
+ },
+ "under": {
+  "forms": [
+   "american_hornbeam",
+   "bitternut_hickory",
+   "black_cherry",
+   "boxelder",
+   "cherry_laurel",
+   "dogwood",
+   "elm",
+   "hackberry",
+   "holly",
+   "hop_hornbeam",
+   "pawpaw",
+   "privet",
+   "red_buckeye",
+   "red_maple",
+   "redbud",
+   "sassafras",
+   "slippery_elm",
+   "spicebush",
+   "sugar_maple",
+   "sweetgum",
+   "tulip_poplar",
+   "white_ash"
+  ],
+  "w": 467,
+  "h": 373,
+  "corners": {
+   "nw": [
+    -736.353744456215,
+    -505.9361050130646
+   ],
+   "ne": [
+    1130.7840952178829,
+    -505.9361050130646
+   ],
+   "sw": [
+    -736.4147936972553,
+    991.1009602516239
+   ],
+   "se": [
+    1130.8778456894643,
+    991.1009602516239
+   ]
+  },
+  "stem_dims": {
+   "american_hornbeam": {},
+   "bitternut_hickory": {},
+   "black_cherry": {},
+   "boxelder": {},
+   "cherry_laurel": {},
+   "dogwood": {},
+   "elm": {},
+   "hackberry": {},
+   "holly": {},
+   "hop_hornbeam": {},
+   "pawpaw": {},
+   "privet": {},
+   "red_buckeye": {},
+   "red_maple": {},
+   "redbud": {},
+   "sassafras": {},
+   "slippery_elm": {},
+   "spicebush": {},
+   "sugar_maple": {},
+   "sweetgum": {},
+   "tulip_poplar": {},
+   "white_ash": {}
+  },
+  "height_range_m": [
+   0.5,
+   4
+  ]
+ },
+ "ivy": null
+}

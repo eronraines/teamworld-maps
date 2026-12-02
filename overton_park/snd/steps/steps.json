@@ -1,0 +1,59 @@
+{
+ "note": "worker M footstep sets: file names per set; credits in CREDITS.txt",
+ "kinds": {
+  "dirt": [
+   "dirt_0.mp3",
+   "dirt_1.mp3",
+   "dirt_2.mp3"
+  ],
+  "grass": [
+   "grass_0.mp3",
+   "grass_1.mp3",
+   "grass_2.mp3",
+   "grass_3.mp3",
+   "grass_4.mp3"
+  ],
+  "gravel": [
+   "gravel_0.mp3",
+   "gravel_1.mp3",
+   "gravel_2.mp3"
+  ],
+  "litter": [
+   "litter_0.mp3",
+   "litter_1.mp3",
+   "litter_2.mp3",
+   "litter_3.mp3"
+  ],
+  "paved": [
+   "paved_0.mp3",
+   "paved_1.mp3",
+   "paved_2.mp3",
+   "paved_3.mp3",
+   "paved_4.mp3",
+   "paved_5.mp3"
+  ],
+  "splash": [
+   "splash_0.mp3"
+  ],
+  "swim": [
+   "swim_0.mp3",
+   "swim_1.mp3",
+   "swim_2.mp3"
+  ],
+  "wade": [
+   "wade_0.mp3",
+   "wade_1.mp3",
+   "wade_2.mp3"
+  ],
+  "wood": [
+   "wood_0.mp3",
+   "wood_1.mp3",
+   "wood_2.mp3",
+   "wood_3.mp3",
+   "wood_4.mp3",
+   "wood_5.mp3",
+   "wood_6.mp3",
+   "wood_7.mp3"
+  ]
+ }
+}

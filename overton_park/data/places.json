@@ -28,17 +28,18 @@
    ],
    "src": "chosen from LiDAR canopy, cover and slope",
    "ground_m": 79.7,
-   "cover": "lawn"
+   "cover": "lawn",
+   "spot": "station"
   },
   {
    "id": "bank",
    "icon": "🌊",
    "name": "Rainbow Lake, west shore",
    "sub": "The lake and its bank.",
-   "x": -50,
+   "x": -18,
    "z": 0,
    "look": [
-    0,
+    -6,
     0
    ],
    "spot": "bank",
@@ -57,10 +58,25 @@
     0,
     0
    ],
-   "spot": "lawn",
    "src": "cover map",
    "ground_m": 80.16,
    "cover": "lawn"
+  },
+  {
+   "id": "lane",
+   "icon": "🛣️",
+   "name": "Old Forest Lane",
+   "sub": "The park drive south of the Greensward.",
+   "x": -97,
+   "z": 221,
+   "look": [
+    -97,
+    217
+   ],
+   "spot": "lane",
+   "src": "OSM Old Forest Lane (surface=asphalt); checked against cover, junction19 survey and LiDAR (w/op/wq/check_quests.py)",
+   "ground_m": 79.95,
+   "cover": "asphalt"
   },
   {
    "id": "playground",
@@ -224,7 +240,6 @@
     0,
     0
    ],
-   "spot": "lot",
    "src": "OSM parking aisles",
    "ground_m": 80.44,
    "cover": "asphalt"

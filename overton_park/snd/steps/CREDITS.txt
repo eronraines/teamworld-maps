@@ -1,0 +1,19 @@
+Footstep and water sounds (snd/steps). Each file is trimmed (starts at the foot's contact), made mono, level-matched and
+saved as MP3; some are pitch-shifted copies for variety (marked). Tool: w/wM/tools/make_steps.sh. Originals: w/wM/snd_src.
+
+paved_0..4.mp3, grass_0..4.mp3, wood_0..4.mp3
+  Kenney, "Impact Sounds" (footstep_concrete_000-004, footstep_grass_000-004, footstep_wood_000-004). CC0 1.0.
+  https://kenney.nl/assets/impact-sounds  (copy used: github.com/Boyquotes/kenney-impact-sounds-for-godot, LICENSE = CC0 1.0)
+
+paved_5.mp3 (stone01), wood_5..7.mp3 (wood01-03), gravel_0..2.mp3 (gravel; 1 and 2 pitch-shifted), litter_0..3.mp3
+(leaves01-02; 2 and 3 pitch-shifted), dirt_0..2.mp3 (mud02; 1 and 2 pitch-shifted)
+  kddekadenz, "Different steps on wood, stone, leaves, gravel and mud" ([kdd]DifferentSteps), OpenGameArt
+  https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud . Listed in OpenGameArt's CC0
+  collections; a comment there says the recordings came from pdsounds.org (public domain). The licence field did not
+  show in the copy of the page read on 1 Dec 2026: check it on the page before publishing.
+  (copy used: github.com/fangzhangmnm/ZeldaLike, chara/assets/IMPORT/[kdd]DifferentSteps)
+
+wade_0..2.mp3, swim_0..2.mp3 (slowed and darkened: changed), splash_0.mp3 (slowed: changed)
+  AGFX, water footsteps (freesound pack 1253, https://freesound.org/people/AGFX/packs/1253/), CC BY 3.0
+  https://creativecommons.org/licenses/by/3.0/ . As distributed in Minetest Game (default_water_footstep.1-3.ogg,
+  github.com/luanti-org/minetest_game mods/default/README.md credits them to AGFX, CC BY 3.0).
