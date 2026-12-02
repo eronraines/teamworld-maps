@@ -1,0 +1,346 @@
+{
+ "name": "Overton Park",
+ "id": "overton_park",
+ "made": "1 Dec 2026",
+ "centre": {
+  "lat": 35.14814295209381,
+  "lon": -89.99142346944964
+ },
+ "frame": {
+  "proj": "+proj=tmerc +lat_0=35.14814295209381 +lon_0=-89.99142346944964 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+  "x": "metres east",
+  "z": "metres south",
+  "y": "metres above sea level (NAVD88)"
+ },
+ "elevation_m": 82.3,
+ "time_zone": "America/Chicago",
+ "nws_station": "KMEM",
+ "nws_station_name": "Memphis International Airport",
+ "wind_exposure": "park: open lawns, golf course and lake beside a closed old-growth forest",
+ "terrain": {
+  "file": "data/terrain.bin",
+  "n": 2000,
+  "cell": 1,
+  "half": 1000,
+  "base": 71,
+  "unit": 0.01
+ },
+ "cover": {
+  "file": "data/cover.png",
+  "cell": 0.5,
+  "classes": [
+   "lawn",
+   "meadow",
+   "litter",
+   "asphalt",
+   "concrete",
+   "gravel",
+   "soil",
+   "water",
+   "building"
+  ]
+ },
+ "info": {
+  "file": "data/info.png",
+  "cell": 1,
+  "r": "canopy height x4 (m)",
+  "g": "greenness June 2025 x255",
+  "b": "water depth cm (estimated)",
+  "a": "closed woods"
+ },
+ "under": {
+  "file": "data/under5m.png",
+  "cell": 5,
+  "note": "LiDAR returns 0.3-2 m above ground per 1000 returns; 255 = no point data"
+ },
+ "ortho": {
+  "file": "data/ortho.jpg",
+  "far": "data/ortho_1k.jpg",
+  "size": 4096,
+  "note": "NAIP 10 June 2025 (USDA, public domain), 30 cm source resampled to 0.49 m"
+ },
+ "trees": {
+  "file": "data/trees.bin",
+  "cols": [
+   "x",
+   "z",
+   "ground",
+   "height",
+   "crown_radius",
+   "offset_x",
+   "offset_z",
+   "crown_base",
+   "form",
+   "species",
+   "simulated",
+   "chance",
+   "seed",
+   "stem_cm",
+   "id"
+  ],
+  "forms": [
+   "american_beech",
+   "american_hornbeam",
+   "bald_cypress",
+   "bitternut_hickory",
+   "black_cherry",
+   "black_oak",
+   "boxelder",
+   "callery_pear",
+   "cherry_laurel",
+   "cherrybark_oak",
+   "crape_myrtle",
+   "dogwood",
+   "elm",
+   "hackberry",
+   "holly",
+   "hop_hornbeam",
+   "loblolly_pine",
+   "magnolia",
+   "mockernut_hickory",
+   "pawpaw",
+   "pecan",
+   "privet",
+   "red_buckeye",
+   "red_maple",
+   "redbud",
+   "redcedar",
+   "sassafras",
+   "shumard_oak",
+   "silver_maple",
+   "slippery_elm",
+   "southern_red_oak",
+   "sugar_maple",
+   "sweetgum",
+   "sycamore",
+   "tulip_poplar",
+   "water_oak",
+   "white_ash",
+   "white_oak",
+   "willow_oak"
+  ],
+  "species": [
+   "american_beech",
+   "american_elm",
+   "american_hornbeam",
+   "bald_cypress",
+   "bitternut_hickory",
+   "black_cherry",
+   "black_oak",
+   "boxelder",
+   "callery_pear",
+   "cherry_laurel",
+   "cherrybark_oak",
+   "crape_myrtle",
+   "dogwood",
+   "elm",
+   "hackberry",
+   "holly",
+   "hop_hornbeam",
+   "loblolly_pine",
+   "magnolia",
+   "mockernut_hickory",
+   "pawpaw",
+   "pecan",
+   "privet",
+   "red_buckeye",
+   "red_maple",
+   "redbud",
+   "redcedar",
+   "sassafras",
+   "shumard_oak",
+   "silver_maple",
+   "slippery_elm",
+   "southern_red_oak",
+   "sugar_maple",
+   "sugarberry",
+   "sweetgum",
+   "sycamore",
+   "tulip_poplar",
+   "water_oak",
+   "white_ash",
+   "white_oak",
+   "willow_oak"
+  ],
+  "names": {
+   "magnolia": [
+    "Magnolia grandiflora",
+    "southern magnolia"
+   ],
+   "red_maple": [
+    "Acer rubrum",
+    "red maple"
+   ],
+   "loblolly_pine": [
+    "Pinus taeda",
+    "loblolly pine"
+   ],
+   "holly": [
+    "Ilex opaca",
+    "American holly"
+   ],
+   "willow_oak": [
+    "Quercus phellos",
+    "willow oak"
+   ],
+   "southern_red_oak": [
+    "Quercus falcata",
+    "southern red oak"
+   ],
+   "sweetgum": [
+    "Liquidambar styraciflua",
+    "sweetgum"
+   ],
+   "water_oak": [
+    "Quercus nigra",
+    "water oak"
+   ],
+   "elm": [
+    "Ulmus americana",
+    "American elm"
+   ],
+   "silver_maple": [
+    "Acer saccharinum",
+    "silver maple"
+   ],
+   "callery_pear": [
+    "Pyrus calleryana",
+    "Callery pear"
+   ],
+   "redbud": [
+    "Cercis canadensis",
+    "redbud"
+   ],
+   "tulip_poplar": [
+    "Liriodendron tulipifera",
+    "tulip poplar"
+   ],
+   "bitternut_hickory": [
+    "Carya cordiformis",
+    "bitternut hickory"
+   ],
+   "bald_cypress": [
+    "Taxodium distichum",
+    "bald cypress"
+   ],
+   "redcedar": [
+    "Juniperus virginiana",
+    "eastern redcedar"
+   ],
+   "dogwood": [
+    "Cornus florida",
+    "flowering dogwood"
+   ],
+   "white_ash": [
+    "Fraxinus americana",
+    "white ash"
+   ],
+   "crape_myrtle": [
+    "Lagerstroemia indica",
+    "crape myrtle"
+   ],
+   "pecan": [
+    "Carya illinoinensis",
+    "pecan"
+   ],
+   "privet": [
+    "Ligustrum sinense",
+    "Chinese privet"
+   ],
+   "hackberry": [
+    "Celtis laevigata",
+    "sugarberry"
+   ],
+   "sycamore": [
+    "Platanus occidentalis",
+    "sycamore"
+   ],
+   "white_oak": [
+    "Quercus alba",
+    "white oak"
+   ],
+   "american_beech": [
+    "Fagus grandifolia",
+    "American beech"
+   ],
+   "cherrybark_oak": [
+    "Quercus pagoda",
+    "cherrybark oak"
+   ],
+   "boxelder": [
+    "Acer negundo",
+    "boxelder"
+   ],
+   "slippery_elm": [
+    "Ulmus rubra",
+    "slippery elm"
+   ],
+   "hop_hornbeam": [
+    "Ostrya virginiana",
+    "hop hornbeam"
+   ],
+   "black_cherry": [
+    "Prunus serotina",
+    "black cherry"
+   ],
+   "pawpaw": [
+    "Asimina triloba",
+    "pawpaw"
+   ],
+   "american_elm": [
+    "Ulmus americana",
+    "American elm"
+   ],
+   "shumard_oak": [
+    "Quercus shumardii",
+    "Shumard oak"
+   ],
+   "sugarberry": [
+    "Celtis laevigata",
+    "sugarberry"
+   ],
+   "mockernut_hickory": [
+    "Carya tomentosa",
+    "mockernut hickory"
+   ],
+   "sassafras": [
+    "Sassafras albidum",
+    "sassafras"
+   ],
+   "sugar_maple": [
+    "Acer saccharum",
+    "sugar maple"
+   ],
+   "american_hornbeam": [
+    "Carpinus caroliniana",
+    "American hornbeam"
+   ],
+   "black_oak": [
+    "Quercus velutina",
+    "black oak"
+   ],
+   "cherry_laurel": [
+    "Prunus caroliniana",
+    "cherry laurel"
+   ],
+   "red_buckeye": [
+    "Aesculus pavia",
+    "red buckeye"
+   ]
+  },
+  "basis": "data/trees_basis.csv"
+ },
+ "buildings": "data/buildings.json",
+ "ways": "data/ways.json",
+ "water": "data/water.json",
+ "surfaces": {
+  "lake": "Rainbow Lake",
+  "lawn": "the Greensward",
+  "forest": "the Old Forest"
+ },
+ "bounds": {
+  "half": 1000,
+  "park_edge": "data/park_edge.json",
+  "note": "2 km square centred on Rainbow Lake; walking limited to the park block plus a margin"
+ }
+}

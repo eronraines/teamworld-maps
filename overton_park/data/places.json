@@ -1,0 +1,242 @@
+{
+ "places": [
+  {
+   "id": "start",
+   "icon": "📏",
+   "name": "Start point and lens board",
+   "sub": "Where you begin, by Rainbow Lake.",
+   "x": -39,
+   "z": 22,
+   "look": [
+    -36,
+    22
+   ],
+   "src": "Rainbow Lake map",
+   "ground_m": 77.33,
+   "cover": "lawn"
+  },
+  {
+   "id": "station",
+   "icon": "🌡️",
+   "name": "Weather station on the Greensward",
+   "sub": "Open lawn, far from trees and buildings: the right place to read the weather.",
+   "x": -130.5,
+   "z": 96.5,
+   "look": [
+    0,
+    0
+   ],
+   "src": "chosen from LiDAR canopy, cover and slope",
+   "ground_m": 79.7,
+   "cover": "lawn"
+  },
+  {
+   "id": "bank",
+   "icon": "🌊",
+   "name": "Rainbow Lake, west shore",
+   "sub": "The lake and its bank.",
+   "x": -50,
+   "z": 0,
+   "look": [
+    0,
+    0
+   ],
+   "spot": "bank",
+   "src": "OSM water outline",
+   "ground_m": 77.65,
+   "cover": "lawn"
+  },
+  {
+   "id": "lawn",
+   "icon": "🌱",
+   "name": "The Greensward",
+   "sub": "The big open lawn west of the lake.",
+   "x": -170,
+   "z": -20,
+   "look": [
+    0,
+    0
+   ],
+   "spot": "lawn",
+   "src": "cover map",
+   "ground_m": 80.16,
+   "cover": "lawn"
+  },
+  {
+   "id": "playground",
+   "icon": "🛝",
+   "name": "Rainbow Lake playground",
+   "sub": "South of the lake.",
+   "x": -20,
+   "z": 208,
+   "look": [
+    0,
+    0
+   ],
+   "src": "OSM (via junction19 features), approximate",
+   "ground_m": 78.4,
+   "cover": "litter"
+  },
+  {
+   "id": "forest",
+   "icon": "🌳",
+   "name": "Inside the Old Forest",
+   "sub": "Under the old trees.",
+   "x": 210,
+   "z": 110,
+   "look": [
+    240,
+    120
+   ],
+   "spot": "forest",
+   "src": "LiDAR closed canopy",
+   "ground_m": 77.86,
+   "cover": "litter"
+  },
+  {
+   "id": "junction",
+   "icon": "🥾",
+   "name": "Old Forest trail junction",
+   "sub": "Deep in the forest where the trails meet.",
+   "x": 507.4,
+   "z": 552.6,
+   "look": [
+    527.4,
+    552.6
+   ],
+   "src": "junction19 detailed junction (park coords 1243,1055)",
+   "ground_m": 82.13,
+   "cover": "concrete"
+  },
+  {
+   "id": "eastpkwy",
+   "icon": "🌲",
+   "name": "Old Forest, East Parkway side",
+   "sub": "The east edge of the forest by the East Parkway pavilion.",
+   "x": 738.7,
+   "z": 123.1,
+   "look": [
+    600,
+    120
+   ],
+   "src": "OSM building",
+   "ground_m": 88.99,
+   "cover": "lawn"
+  },
+  {
+   "id": "shell",
+   "icon": "🎵",
+   "name": "Overton Park Shell (Levitt Shell)",
+   "sub": "The outdoor music shell.",
+   "x": -282.7,
+   "z": 264.2,
+   "look": [
+    -307.7,
+    274.2
+   ],
+   "src": "OSM building",
+   "ground_m": 82.23,
+   "cover": "concrete"
+  },
+  {
+   "id": "brooks",
+   "icon": "🖼️",
+   "name": "Brooks Museum of Art",
+   "sub": "The art museum in the park.",
+   "x": -258.8,
+   "z": 365.9,
+   "look": [
+    -288.8,
+    395.9
+   ],
+   "src": "OSM building",
+   "ground_m": 87.88,
+   "cover": "building"
+  },
+  {
+   "id": "campanile",
+   "icon": "🔔",
+   "name": "McFarland Campanile and Veterans Plaza",
+   "sub": "The bell tower and the veterans memorials.",
+   "x": -138.5,
+   "z": 291.5,
+   "look": [
+    -153.5,
+    306.5
+   ],
+   "src": "OSM building; Veterans Plaza Drive",
+   "ground_m": 81.98,
+   "cover": "concrete"
+  },
+  {
+   "id": "garden",
+   "icon": "⛲",
+   "name": "Formal Garden and fountain",
+   "sub": "The Willingham fountain.",
+   "x": -338.7,
+   "z": 519.2,
+   "look": [
+    -353.7,
+    519.2
+   ],
+   "src": "OSM building (fountain); garden extent not on hand",
+   "ground_m": 88.35,
+   "cover": "lawn"
+  },
+  {
+   "id": "golf",
+   "icon": "⛳",
+   "name": "Overton Park golf course",
+   "sub": "The nine-hole course by the clubhouse.",
+   "x": 28.8,
+   "z": 474.5,
+   "look": [
+    150,
+    600
+   ],
+   "src": "OSM building; junction19 golf greens",
+   "ground_m": 80.52,
+   "cover": "litter"
+  },
+  {
+   "id": "zoo",
+   "icon": "🦁",
+   "name": "Memphis Zoo edge",
+   "sub": "The zoo fence north of the lake.",
+   "x": -60,
+   "z": -200,
+   "look": [
+    -100,
+    -280
+   ],
+   "src": "OSM zoo buildings",
+   "ground_m": 77.06,
+   "cover": "litter"
+  },
+  {
+   "id": "lot",
+   "icon": "🅿️",
+   "name": "Zoo and Greensward parking",
+   "sub": "The big lot north-west of the lake.",
+   "x": -260,
+   "z": -120,
+   "look": [
+    0,
+    0
+   ],
+   "spot": "lot",
+   "src": "OSM parking aisles",
+   "ground_m": 80.44,
+   "cover": "asphalt"
+  }
+ ],
+ "weather_station": {
+  "x": -130.5,
+  "z": 96.5,
+  "ground_m": 79.7,
+  "clear_m": 71.3,
+  "canopy_within_30m_max_m": 0.2,
+  "note": "open mown lawn on the Greensward, the flat spot farthest from trees, buildings and paving; an imaginary station (there is no real station here); thermometer 2 m (1.5-2 m WMO), anemometer 10 m"
+ },
+ "note": "x metres east, z metres south of the Rainbow Lake centre; look = point to face. travel.js should snap each to walkable ground (NAV.nearestOk). \"spot\" = existing quest spot key (Q.SPOT) when the quest defines one."
+}

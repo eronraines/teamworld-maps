@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overton Park · Memphis</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%234a7fa8%22/%3E%3C/svg%3E">
+<style>
+[hidden]{display:none!important}
+:root{--ts:1;--bg:rgba(14,20,26,.86);--bd:rgba(255,255,255,.18);--ac:#ffd34d}
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#fff;font:calc(17px*var(--ts))/1.45 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+#stage,#view{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0d1217;z-index:50;font-size:18px;text-align:center}
+#load .err{max-width:620px;padding:20px;line-height:1.5}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+button:focus-visible,#view:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+kbd{display:inline-block;min-width:1.2em;padding:0 .35em;border:1px solid rgba(255,255,255,.5);border-radius:4px;font:inherit;font-size:.9em;text-align:center;background:rgba(255,255,255,.08)}
+small,.small{font-size:16px;opacity:.85}
+#next{position:fixed;top:10px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:10;max-width:94vw}
+#nextBtn{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--bd);border-radius:24px;padding:6px 18px;text-align:left}
+#arrow{display:inline-block;color:var(--ac);font-size:1.2em;transition:transform .15s}
+#why{background:var(--bg);border:1px solid var(--bd);border-radius:24px;padding:6px 14px}
+#act{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:10;background:var(--ac);color:#1d1a10;font-weight:700;border:0;border-radius:28px;padding:10px 26px;box-shadow:0 3px 12px rgba(0,0,0,.4)}
+.corner{background:var(--bg);border:1px solid var(--bd);border-radius:16px;padding:6px 14px;display:flex;flex-direction:column;align-items:center;font-size:24px;line-height:1.1}
+.corner span{font-size:16px}
+#phoneBtn{position:fixed;left:14px;bottom:14px;z-index:10}
+#br{position:fixed;right:14px;bottom:14px;display:flex;gap:10px;align-items:flex-end;z-index:10}
+#compass{width:60px;height:60px;border-radius:50%;background:var(--bg);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center}
+#needle{width:60px;height:60px;display:flex;align-items:flex-start;justify-content:center;color:#ff7a6a;font-weight:800;font-size:18px;padding-top:2px;box-sizing:border-box}
+#belt{position:fixed;right:14px;bottom:100px;z-index:12;background:var(--bg);border:1px solid var(--bd);border-radius:16px;padding:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#belt button{display:flex;flex-direction:column;align-items:center;gap:2px;background:rgba(255,255,255,.06);border:1px solid var(--bd);border-radius:12px;padding:8px 10px;min-width:120px}
+#belt button span{font-size:28px}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:8px 16px;max-width:80vw;opacity:0;transition:opacity .3s;z-index:11;pointer-events:none;text-align:center}
+#toast.on{opacity:1}
+#pop{position:fixed;left:50%;top:30%;transform:translateX(-50%);font-size:28px;font-weight:800;color:var(--ac);text-shadow:0 2px 8px #000;opacity:0;pointer-events:none;z-index:13}
+#pop.on{animation:pop 2.2s ease-out}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,10px)}15%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-30px)}}
+#phone{position:fixed;left:14px;bottom:90px;width:min(470px,92vw);max-height:76vh;overflow:auto;background:rgba(14,20,26,.95);border:1px solid var(--bd);border-radius:20px;padding:12px 16px;z-index:14}
+#phone .ph{display:flex;align-items:center;gap:10px;margin-bottom:8px}#phone .ph b{flex:1;font-size:20px}
+#phone .ph button{background:rgba(255,255,255,.08);border:1px solid var(--bd);border-radius:10px;padding:4px 12px}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.apps button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;background:rgba(255,255,255,.06);border:1px solid var(--bd);border-radius:14px}
+.apps button span{font-size:30px}
+.mis{list-style:none;padding:0;margin:0}.mis li{margin:6px 0}.mis button{width:100%;text-align:left;background:rgba(255,255,255,.06);border:1px solid var(--bd);border-radius:12px;padding:8px 12px}.mis small{display:block}
+table{border-collapse:collapse;width:100%}td,th{padding:5px 6px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:top}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row button{background:rgba(255,255,255,.08);border:1px solid var(--bd);border-radius:10px;padding:6px 14px}
+[aria-pressed=true]{background:rgba(255,211,77,.25)!important;border-color:var(--ac)!important}
+#card{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);z-index:20}
+#card .cin{width:min(640px,92vw);max-height:86vh;overflow:auto;background:rgba(14,20,26,.96);border:1px solid var(--bd);border-radius:20px;padding:20px 24px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+#card h2{margin:0 0 10px;font-size:24px}#card h2 small{display:block;font-weight:400;font-size:16px;opacity:.8;margin-top:2px}
+#cardBtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#cardBtns button{background:var(--ac);color:#1d1a10;font-weight:700;border:0;border-radius:22px;padding:8px 20px}
+#cardBtns button.opt{background:rgba(255,255,255,.1);color:#fff;font-weight:400;border:1px solid var(--bd);border-radius:12px;text-align:left;width:100%}
+#cardBtns button.wrong{opacity:.5;text-decoration:line-through}
+.rule{background:rgba(255,140,110,.15);border-left:4px solid #ff8c6e;padding:8px 12px;border-radius:6px;margin-top:10px}
+.right{color:#9fe58a;font-weight:800;font-size:22px}
+.tasks li{margin:6px 0}.tasks li.ok{opacity:.7}
+.stepper{display:flex;align-items:center;gap:16px;margin:8px 0}.stepper button{width:56px;height:56px;font-size:28px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid var(--bd)}.stepper output{font-size:32px;font-weight:800;min-width:110px;text-align:center}
+.clues{display:grid;gap:8px}.clue{text-align:left;background:rgba(255,255,255,.08);border:1px solid var(--bd);border-radius:12px;padding:8px 12px}
+.cmp td,.cmp th{font-size:16px}
+#mapc{width:100%;height:auto;border-radius:12px;background:#222}
+#dev{position:fixed;right:14px;bottom:100px;width:min(360px,90vw);background:rgba(14,20,26,.92);border:1px solid var(--bd);border-radius:16px;padding:12px 14px;z-index:11}
+#dev.saved{box-shadow:0 0 0 3px var(--ac)}
+#dev .un{display:flex;justify-content:space-between;align-items:center;font-weight:700}#dev .un span{font-weight:400;opacity:.85}
+#dev .uqb{width:40px;min-height:40px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid var(--bd)}
+#dev .uv{font-size:34px;font-weight:800;margin:6px 0 2px;opacity:.7}#dev .uv.ok{opacity:1}#dev .uv small{display:block;font-size:16px;font-weight:400}
+#dev .uc{opacity:.85}#dev .uq p{margin:6px 0}
+#dev .ub{display:flex;gap:8px;margin-top:8px}#dev .ub button{background:rgba(255,255,255,.1);border:1px solid var(--bd);border-radius:12px;padding:6px 12px}#dev .ub .pri{background:var(--ac);color:#1d1a10;font-weight:700;border:0}
+#dev .ub [aria-disabled=true]{opacity:.45}
+.rad .st small{font-size:16px!important}.rad p,.rad .small{font-size:16px}
+#stick{position:fixed;left:24px;bottom:110px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3);z-index:9;touch-action:none}
+#knob{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.5)}
+.sl ul{padding-left:20px}.sl button.pri{background:var(--ac);color:#1d1a10;font-weight:700;border:0}.sl button{background:rgba(255,255,255,.08);border:1px solid var(--bd);border-radius:12px;padding:6px 14px;margin:4px 4px 4px 0}
+.slpics{display:flex;gap:8px}.slpics img{width:48%;border-radius:10px}.slone{width:100%;border-radius:10px}.sltypes{display:grid;gap:8px;margin:8px 0}.sltype{text-align:left;width:100%}.sltype b{display:block}.sltype small{display:block}.sltype .badge{display:inline-block;background:var(--ac);color:#1d1a10;border-radius:8px;padding:0 8px;font-size:16px;margin:2px 0}
+.slchips{display:flex;flex-wrap:wrap;gap:6px}.slchips button{display:flex;flex-direction:column;text-align:left}.slchips i{font-style:italic}.sllog{font-size:16px}
+.caltap{position:relative}.caltap img{width:100%;display:block;border-radius:10px;cursor:crosshair}.caltap svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.sndc{width:100%;border-radius:10px}
+#aim{position:fixed;inset:0;z-index:15;pointer-events:none}#aim .af{position:absolute;left:50%;top:50%;height:84vh;aspect-ratio:3/4;transform:translate(-50%,-50%);border:3px solid rgba(255,255,255,.85);border-radius:16px;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+#aim .ab{position:absolute;left:38%;top:38%;width:24%;height:24%;border:3px solid #ffd34d;border-radius:6px}#aimT{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:8px 16px;border-radius:14px;margin:0;text-align:center}
+.aimB{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:10px;pointer-events:auto}.aimB button{border-radius:24px;padding:8px 20px;border:0}#aimGo{background:var(--ac);color:#1d1a10;font-weight:700}#aimNo{background:var(--bg);color:#fff;border:1px solid var(--bd)!important}
+body.hc #nextBtn,body.hc .corner,body.hc #phone,body.hc #card .cin,body.hc #dev,body.hc #toast{background:#000;border-color:#fff}
+@media (max-width:700px){#belt{grid-template-columns:repeat(2,1fr)}#act{bottom:86px}}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="load"><div><div style="font-size:26px;margin-bottom:8px">Overton Park · Memphis</div><div id="loadmsg">Starting</div></div></div>
+<script>
+// WebGL 2 check before anything is downloaded
+(function () { var c = document.createElement('canvas'); if (!c.getContext('webgl2')) { document.getElementById('load').innerHTML = '<div class="err"><b>This browser has 3D graphics switched off.</b><br>In Chrome: Settings, System, turn on "Use graphics acceleration when available", Relaunch, then open this page again.</div>'; window.__noGL = true } })()
+</script>
+<script>if (!window.__noGL) { var s = document.createElement('script'); s.src = 'app.js'; document.body.appendChild(s) }</script>
+</body>
+</html>
